@@ -1,0 +1,3 @@
+Welcome to the MyAwesomeCursor wiki!
+
+This project contains multiple useful cursor demos, including refactor, rules, skills, ...
